@@ -24,6 +24,18 @@
     "explanation_template": "{source} — participant in → {target}"
   },
   {
+    "source_qid": "Q101119034",
+    "target_qid": "Q136652720",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
     "source_qid": "Q101552155",
     "target_qid": "Q43281567",
     "property_pid": "P50",
@@ -492,32 +504,8 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
-    "source_qid": "Q111483757",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
     "source_qid": "Q111493690",
     "target_qid": "Q58098557",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q111507314",
-    "target_qid": "Q20895785",
     "property_pid": "P50",
     "property_label": "author",
     "relation_label": "author of",
@@ -614,18 +602,6 @@
   {
     "source_qid": "Q112102660",
     "target_qid": "Q57414973",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q112143478",
-    "target_qid": "Q20895785",
     "property_pid": "P50",
     "property_label": "author",
     "relation_label": "author of",
@@ -864,18 +840,6 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
-    "source_qid": "Q113014439",
-    "target_qid": "Q20895785",
-    "property_pid": "P767",
-    "property_label": "contributor to the creative work or subject",
-    "relation_label": "contributed to creative work",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-main.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — contributed to creative work → {target}"
-  },
-  {
     "source_qid": "Q113050853",
     "target_qid": "Q83544134",
     "property_pid": "P50",
@@ -926,6 +890,18 @@
   {
     "source_qid": "Q113247679",
     "target_qid": "Q131148719",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q113247679",
+    "target_qid": "Q56999444",
     "property_pid": "P50",
     "property_label": "author",
     "relation_label": "author of",
@@ -1212,18 +1188,6 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
-    "source_qid": "Q113950224",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
     "source_qid": "Q113950453",
     "target_qid": "Q20895785",
     "property_pid": "P50",
@@ -1232,42 +1196,6 @@
     "direction": "incoming",
     "hop": 1,
     "evidence": "https://query-main.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q113952983",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q113992928",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q113992931",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
     "relationship_type": "explicit",
     "explanation_template": "{source} — author of → {target}"
   },
@@ -1536,30 +1464,6 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
-    "source_qid": "Q114356267",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q114381682",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
     "source_qid": "Q114388501",
     "target_qid": "Q131290397",
     "property_pid": "P50",
@@ -1716,18 +1620,6 @@
     "explanation_template": "{source} — participant in → {target}"
   },
   {
-    "source_qid": "Q114668412",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
     "source_qid": "Q114696580",
     "target_qid": "Q1093434",
     "property_pid": "P101",
@@ -1848,54 +1740,6 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
-    "source_qid": "Q114722385",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q114728200",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q114728201",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q114728202",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
     "source_qid": "Q114869669",
     "target_qid": "Q136437417",
     "property_pid": "P710",
@@ -1968,30 +1812,6 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
-    "source_qid": "Q115249601",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q115359613",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
     "source_qid": "Q115448890",
     "target_qid": "Q89704570",
     "property_pid": "P50",
@@ -2030,18 +1850,6 @@
   {
     "source_qid": "Q115787838",
     "target_qid": "Q67470512",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q115927163",
-    "target_qid": "Q20895785",
     "property_pid": "P50",
     "property_label": "author",
     "relation_label": "author of",
@@ -2126,18 +1934,6 @@
   {
     "source_qid": "Q117480146",
     "target_qid": "Q27947704",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q117810632",
-    "target_qid": "Q20895785",
     "property_pid": "P50",
     "property_label": "author",
     "relation_label": "author of",
@@ -2268,30 +2064,6 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
-    "source_qid": "Q120765481",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q120926167",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
     "source_qid": "Q121364677",
     "target_qid": "Q114444859",
     "property_pid": "P50",
@@ -2412,18 +2184,6 @@
     "explanation_template": "{source} — participant in → {target}"
   },
   {
-    "source_qid": "Q122809614",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
     "source_qid": "Q122829657",
     "target_qid": "Q27947704",
     "property_pid": "P50",
@@ -2462,18 +2222,6 @@
   {
     "source_qid": "Q123003173",
     "target_qid": "Q91290629",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q123218858",
-    "target_qid": "Q7183255",
     "property_pid": "P50",
     "property_label": "author",
     "relation_label": "author of",
@@ -2532,104 +2280,8 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
-    "source_qid": "Q124254609",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
     "source_qid": "Q124306729",
     "target_qid": "Q67470512",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q124338453",
-    "target_qid": "Q7183255",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q124414645",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q124414646",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q124414647",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q124423980",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q124649779",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q124833888",
-    "target_qid": "Q20895785",
     "property_pid": "P50",
     "property_label": "author",
     "relation_label": "author of",
@@ -2678,30 +2330,6 @@
   {
     "source_qid": "Q125229429",
     "target_qid": "Q131273246",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q125289668",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q125289671",
-    "target_qid": "Q20895785",
     "property_pid": "P50",
     "property_label": "author",
     "relation_label": "author of",
@@ -2952,18 +2580,6 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
-    "source_qid": "Q125877807",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
     "source_qid": "Q125921450",
     "target_qid": "Q61041982",
     "property_pid": "P50",
@@ -3048,30 +2664,6 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
-    "source_qid": "Q126191897",
-    "target_qid": "Q7183255",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q126191898",
-    "target_qid": "Q7183255",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
     "source_qid": "Q126191900",
     "target_qid": "Q7183255",
     "property_pid": "P50",
@@ -3096,8 +2688,8 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
-    "source_qid": "Q126191902",
-    "target_qid": "Q7183255",
+    "source_qid": "Q126242014",
+    "target_qid": "Q27947704",
     "property_pid": "P50",
     "property_label": "author",
     "relation_label": "author of",
@@ -3108,8 +2700,8 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
-    "source_qid": "Q126242014",
-    "target_qid": "Q27947704",
+    "source_qid": "Q126301212",
+    "target_qid": "Q58153992",
     "property_pid": "P50",
     "property_label": "author",
     "relation_label": "author of",
@@ -3384,18 +2976,6 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
-    "source_qid": "Q126895100",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
     "source_qid": "Q127291976",
     "target_qid": "Q58098557",
     "property_pid": "P50",
@@ -3468,18 +3048,6 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
-    "source_qid": "Q127630513",
-    "target_qid": "Q7183255",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
     "source_qid": "Q127897887",
     "target_qid": "Q58165014",
     "property_pid": "P50",
@@ -3528,30 +3096,6 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
-    "source_qid": "Q128152901",
-    "target_qid": "Q7183255",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q128152915",
-    "target_qid": "Q7183255",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
     "source_qid": "Q128155124",
     "target_qid": "Q20895785",
     "property_pid": "P50",
@@ -3589,18 +3133,6 @@
   },
   {
     "source_qid": "Q128275568",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q128275568",
     "target_qid": "Q43281567",
     "property_pid": "P50",
     "property_label": "author",
@@ -3614,18 +3146,6 @@
   {
     "source_qid": "Q128275568",
     "target_qid": "Q91595787",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q128276612",
-    "target_qid": "Q7183255",
     "property_pid": "P50",
     "property_label": "author",
     "relation_label": "author of",
@@ -3780,18 +3300,6 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
-    "source_qid": "Q129527470",
-    "target_qid": "Q7183255",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
     "source_qid": "Q129552908",
     "target_qid": "Q27947704",
     "property_pid": "P50",
@@ -3818,54 +3326,6 @@
   {
     "source_qid": "Q129704417",
     "target_qid": "Q131398843",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q129832336",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q129832341",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q129832355",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q129832360",
-    "target_qid": "Q20895785",
     "property_pid": "P50",
     "property_label": "author",
     "relation_label": "author of",
@@ -3948,30 +3408,6 @@
     "explanation_template": "{source} — member of → {target}"
   },
   {
-    "source_qid": "Q130387577",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q130460235",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
     "source_qid": "Q130532308",
     "target_qid": "Q114444859",
     "property_pid": "P50",
@@ -4006,30 +3442,6 @@
     "evidence": "https://query-main.wikidata.org/sparql",
     "relationship_type": "explicit",
     "explanation_template": "{source} — developer of → {target}"
-  },
-  {
-    "source_qid": "Q130718669",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q130735544",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
   },
   {
     "source_qid": "Q130804522",
@@ -4130,18 +3542,6 @@
   {
     "source_qid": "Q130846299",
     "target_qid": "Q136652841",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q131009042",
-    "target_qid": "Q20895785",
     "property_pid": "P50",
     "property_label": "author",
     "relation_label": "author of",
@@ -4705,6 +4105,30 @@
   },
   {
     "source_qid": "Q131279812",
+    "target_qid": "Q140725977",
+    "property_pid": "P1416",
+    "property_label": "affiliation",
+    "relation_label": "affiliation",
+    "direction": "outgoing",
+    "hop": 1,
+    "evidence": "wikidata_entity_json",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — affiliation → {target}"
+  },
+  {
+    "source_qid": "Q131279812",
+    "target_qid": "Q17098398",
+    "property_pid": "P1416",
+    "property_label": "affiliation",
+    "relation_label": "affiliation",
+    "direction": "outgoing",
+    "hop": 1,
+    "evidence": "wikidata_entity_json",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — affiliation → {target}"
+  },
+  {
+    "source_qid": "Q131279812",
     "target_qid": "Q681025",
     "property_pid": "P1416",
     "property_label": "affiliation",
@@ -4837,18 +4261,6 @@
   },
   {
     "source_qid": "Q131288454",
-    "target_qid": "Q5381367",
-    "property_pid": "P101",
-    "property_label": "field of work",
-    "relation_label": "field of work",
-    "direction": "outgoing",
-    "hop": 1,
-    "evidence": "wikidata_entity_json",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — field of work → {target}"
-  },
-  {
-    "source_qid": "Q131288454",
     "target_qid": "Q129421",
     "property_pid": "P108",
     "property_label": "employer",
@@ -4898,18 +4310,6 @@
   {
     "source_qid": "Q131288619",
     "target_qid": "Q139582272",
-    "property_pid": "P101",
-    "property_label": "field of work",
-    "relation_label": "field of work",
-    "direction": "outgoing",
-    "hop": 1,
-    "evidence": "wikidata_entity_json",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — field of work → {target}"
-  },
-  {
-    "source_qid": "Q131288619",
-    "target_qid": "Q5381367",
     "property_pid": "P101",
     "property_label": "field of work",
     "relation_label": "field of work",
@@ -5038,6 +4438,18 @@
     "evidence": "wikidata_entity_json",
     "relationship_type": "explicit",
     "explanation_template": "{source} — employer → {target}"
+  },
+  {
+    "source_qid": "Q131288660",
+    "target_qid": "Q130549584",
+    "property_pid": "P1416",
+    "property_label": "affiliation",
+    "relation_label": "affiliation",
+    "direction": "outgoing",
+    "hop": 1,
+    "evidence": "wikidata_entity_json",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — affiliation → {target}"
   },
   {
     "source_qid": "Q131288660",
@@ -5353,18 +4765,6 @@
   },
   {
     "source_qid": "Q131398793",
-    "target_qid": "Q5381367",
-    "property_pid": "P101",
-    "property_label": "field of work",
-    "relation_label": "field of work",
-    "direction": "outgoing",
-    "hop": 1,
-    "evidence": "wikidata_entity_json",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — field of work → {target}"
-  },
-  {
-    "source_qid": "Q131398793",
     "target_qid": "Q1075104",
     "property_pid": "P108",
     "property_label": "employer",
@@ -5438,18 +4838,6 @@
   {
     "source_qid": "Q131398807",
     "target_qid": "Q139582272",
-    "property_pid": "P101",
-    "property_label": "field of work",
-    "relation_label": "field of work",
-    "direction": "outgoing",
-    "hop": 1,
-    "evidence": "wikidata_entity_json",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — field of work → {target}"
-  },
-  {
-    "source_qid": "Q131398807",
-    "target_qid": "Q5381367",
     "property_pid": "P101",
     "property_label": "field of work",
     "relation_label": "field of work",
@@ -5772,18 +5160,6 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
-    "source_qid": "Q131469843",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
     "source_qid": "Q131719927",
     "target_qid": "Q91290629",
     "property_pid": "P50",
@@ -5894,18 +5270,6 @@
   {
     "source_qid": "Q131755549",
     "target_qid": "Q139582272",
-    "property_pid": "P101",
-    "property_label": "field of work",
-    "relation_label": "field of work",
-    "direction": "outgoing",
-    "hop": 1,
-    "evidence": "wikidata_entity_json",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — field of work → {target}"
-  },
-  {
-    "source_qid": "Q131755549",
-    "target_qid": "Q5381367",
     "property_pid": "P101",
     "property_label": "field of work",
     "relation_label": "field of work",
@@ -7536,66 +6900,6 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
-    "source_qid": "Q131822455",
-    "target_qid": "Q7183255",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q131822456",
-    "target_qid": "Q7183255",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q131822457",
-    "target_qid": "Q7183255",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q131822458",
-    "target_qid": "Q7183255",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q131822459",
-    "target_qid": "Q7183255",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
     "source_qid": "Q131822487",
     "target_qid": "Q131273499",
     "property_pid": "P50",
@@ -8796,18 +8100,6 @@
     "explanation_template": "{source} — contributed to creative work → {target}"
   },
   {
-    "source_qid": "Q134520857",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
     "source_qid": "Q134531059",
     "target_qid": "Q20895785",
     "property_pid": "P50",
@@ -8952,18 +8244,6 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
-    "source_qid": "Q135317126",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
     "source_qid": "Q135915829",
     "target_qid": "Q20895785",
     "property_pid": "P50",
@@ -8972,18 +8252,6 @@
     "direction": "incoming",
     "hop": 1,
     "evidence": "https://query-main.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q136108658",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
     "relationship_type": "explicit",
     "explanation_template": "{source} — author of → {target}"
   },
@@ -8998,30 +8266,6 @@
     "evidence": "https://query-main.wikidata.org/sparql",
     "relationship_type": "explicit",
     "explanation_template": "{source} — participant in → {target}"
-  },
-  {
-    "source_qid": "Q136289263",
-    "target_qid": "Q7183255",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q136348635",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
   },
   {
     "source_qid": "Q136437417",
@@ -10164,18 +9408,6 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
-    "source_qid": "Q136503696",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
     "source_qid": "Q136532108",
     "target_qid": "Q159172",
     "property_pid": "P101",
@@ -10404,18 +9636,6 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
-    "source_qid": "Q136652514",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
     "source_qid": "Q136652518",
     "target_qid": "Q57539239",
     "property_pid": "P50",
@@ -10442,6 +9662,18 @@
   {
     "source_qid": "Q136652522",
     "target_qid": "Q91290629",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q136652556",
+    "target_qid": "Q91595787",
     "property_pid": "P50",
     "property_label": "author",
     "relation_label": "author of",
@@ -10573,6 +9805,18 @@
   },
   {
     "source_qid": "Q136652663",
+    "target_qid": "Q27926243",
+    "property_pid": "P1416",
+    "property_label": "affiliation",
+    "relation_label": "affiliation",
+    "direction": "outgoing",
+    "hop": 1,
+    "evidence": "wikidata_entity_json",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — affiliation → {target}"
+  },
+  {
+    "source_qid": "Q136652663",
     "target_qid": "Q30287134",
     "property_pid": "P1416",
     "property_label": "affiliation",
@@ -10680,6 +9924,18 @@
     "explanation_template": "{source} — member of → {target}"
   },
   {
+    "source_qid": "Q136652767",
+    "target_qid": "Q136652720",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
     "source_qid": "Q136652772",
     "target_qid": "Q139582272",
     "property_pid": "P101",
@@ -10694,18 +9950,6 @@
   {
     "source_qid": "Q136652772",
     "target_qid": "Q309823",
-    "property_pid": "P101",
-    "property_label": "field of work",
-    "relation_label": "field of work",
-    "direction": "outgoing",
-    "hop": 1,
-    "evidence": "wikidata_entity_json",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — field of work → {target}"
-  },
-  {
-    "source_qid": "Q136652772",
-    "target_qid": "Q5381367",
     "property_pid": "P101",
     "property_label": "field of work",
     "relation_label": "field of work",
@@ -11017,6 +10261,18 @@
   },
   {
     "source_qid": "Q136652854",
+    "target_qid": "Q140705059",
+    "property_pid": "P1416",
+    "property_label": "affiliation",
+    "relation_label": "affiliation",
+    "direction": "outgoing",
+    "hop": 1,
+    "evidence": "wikidata_entity_json",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — affiliation → {target}"
+  },
+  {
+    "source_qid": "Q136652854",
     "target_qid": "Q604487",
     "property_pid": "P1416",
     "property_label": "affiliation",
@@ -11280,18 +10536,6 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
-    "source_qid": "Q136653000",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
     "source_qid": "Q136653002",
     "target_qid": "Q58098557",
     "property_pid": "P50",
@@ -11340,80 +10584,8 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
-    "source_qid": "Q136653025",
-    "target_qid": "Q7183255",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q136653031",
-    "target_qid": "Q7183255",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q136653032",
-    "target_qid": "Q7183255",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q136653035",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
     "source_qid": "Q136653038",
     "target_qid": "Q57414973",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q136653045",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q136653046",
-    "target_qid": "Q20895785",
     "property_pid": "P50",
     "property_label": "author",
     "relation_label": "author of",
@@ -11496,30 +10668,6 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
-    "source_qid": "Q136719783",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q136771105",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
     "source_qid": "Q136821590",
     "target_qid": "Q61041982",
     "property_pid": "P50",
@@ -11540,18 +10688,6 @@
     "direction": "incoming",
     "hop": 1,
     "evidence": "https://query-main.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q136916345",
-    "target_qid": "Q7183255",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
     "relationship_type": "explicit",
     "explanation_template": "{source} — author of → {target}"
   },
@@ -11628,18 +10764,6 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
-    "source_qid": "Q136916360",
-    "target_qid": "Q7183255",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
     "source_qid": "Q136916362",
     "target_qid": "Q7183255",
     "property_pid": "P50",
@@ -11712,30 +10836,6 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
-    "source_qid": "Q137274587",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q137374886",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
     "source_qid": "Q137387917",
     "target_qid": "Q61041982",
     "property_pid": "P50",
@@ -11748,20 +10848,8 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
-    "source_qid": "Q137426564",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q137439583",
-    "target_qid": "Q20895785",
+    "source_qid": "Q137421280",
+    "target_qid": "Q114444859",
     "property_pid": "P50",
     "property_label": "author",
     "relation_label": "author of",
@@ -11784,8 +10872,8 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
-    "source_qid": "Q138233208",
-    "target_qid": "Q20895785",
+    "source_qid": "Q137557485",
+    "target_qid": "Q84037826",
     "property_pid": "P50",
     "property_label": "author",
     "relation_label": "author of",
@@ -11936,18 +11024,6 @@
     "direction": "incoming",
     "hop": 1,
     "evidence": "https://query-main.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q139789796",
-    "target_qid": "Q20895785",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
     "relationship_type": "explicit",
     "explanation_template": "{source} — author of → {target}"
   },
@@ -12458,6 +11534,30 @@
   {
     "source_qid": "Q140404725",
     "target_qid": "Q67470512",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140442588",
+    "target_qid": "Q131279812",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140442675",
+    "target_qid": "Q131279812",
     "property_pid": "P50",
     "property_label": "author",
     "relation_label": "author of",
@@ -13692,30 +12792,6 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
-    "source_qid": "Q140645598",
-    "target_qid": "Q126709793",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
-    "source_qid": "Q140645598",
-    "target_qid": "Q63930019",
-    "property_pid": "P50",
-    "property_label": "author",
-    "relation_label": "author of",
-    "direction": "incoming",
-    "hop": 1,
-    "evidence": "https://query-scholarly.wikidata.org/sparql",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — author of → {target}"
-  },
-  {
     "source_qid": "Q140645634",
     "target_qid": "Q63930019",
     "property_pid": "P50",
@@ -13813,7 +12889,199 @@
   },
   {
     "source_qid": "Q140646287",
+    "target_qid": "Q131161926",
+    "property_pid": "P710",
+    "property_label": "participant",
+    "relation_label": "participant in",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — participant in → {target}"
+  },
+  {
+    "source_qid": "Q140646287",
+    "target_qid": "Q131273246",
+    "property_pid": "P710",
+    "property_label": "participant",
+    "relation_label": "participant in",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — participant in → {target}"
+  },
+  {
+    "source_qid": "Q140646287",
+    "target_qid": "Q131288454",
+    "property_pid": "P710",
+    "property_label": "participant",
+    "relation_label": "participant in",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — participant in → {target}"
+  },
+  {
+    "source_qid": "Q140646287",
+    "target_qid": "Q131288660",
+    "property_pid": "P710",
+    "property_label": "participant",
+    "relation_label": "participant in",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — participant in → {target}"
+  },
+  {
+    "source_qid": "Q140646287",
+    "target_qid": "Q136437417",
+    "property_pid": "P710",
+    "property_label": "participant",
+    "relation_label": "participant in",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — participant in → {target}"
+  },
+  {
+    "source_qid": "Q140646287",
+    "target_qid": "Q136437711",
+    "property_pid": "P710",
+    "property_label": "participant",
+    "relation_label": "participant in",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — participant in → {target}"
+  },
+  {
+    "source_qid": "Q140646287",
+    "target_qid": "Q136437758",
+    "property_pid": "P710",
+    "property_label": "participant",
+    "relation_label": "participant in",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — participant in → {target}"
+  },
+  {
+    "source_qid": "Q140646287",
+    "target_qid": "Q136437796",
+    "property_pid": "P710",
+    "property_label": "participant",
+    "relation_label": "participant in",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — participant in → {target}"
+  },
+  {
+    "source_qid": "Q140646287",
+    "target_qid": "Q136443056",
+    "property_pid": "P710",
+    "property_label": "participant",
+    "relation_label": "participant in",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — participant in → {target}"
+  },
+  {
+    "source_qid": "Q140646287",
+    "target_qid": "Q136443110",
+    "property_pid": "P710",
+    "property_label": "participant",
+    "relation_label": "participant in",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — participant in → {target}"
+  },
+  {
+    "source_qid": "Q140646287",
+    "target_qid": "Q136446224",
+    "property_pid": "P710",
+    "property_label": "participant",
+    "relation_label": "participant in",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — participant in → {target}"
+  },
+  {
+    "source_qid": "Q140646287",
+    "target_qid": "Q136486110",
+    "property_pid": "P710",
+    "property_label": "participant",
+    "relation_label": "participant in",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — participant in → {target}"
+  },
+  {
+    "source_qid": "Q140646287",
+    "target_qid": "Q58476116",
+    "property_pid": "P710",
+    "property_label": "participant",
+    "relation_label": "participant in",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — participant in → {target}"
+  },
+  {
+    "source_qid": "Q140646287",
+    "target_qid": "Q63930019",
+    "property_pid": "P710",
+    "property_label": "participant",
+    "relation_label": "participant in",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — participant in → {target}"
+  },
+  {
+    "source_qid": "Q140646287",
     "target_qid": "Q67470512",
+    "property_pid": "P710",
+    "property_label": "participant",
+    "relation_label": "participant in",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — participant in → {target}"
+  },
+  {
+    "source_qid": "Q140646287",
+    "target_qid": "Q88564972",
+    "property_pid": "P710",
+    "property_label": "participant",
+    "relation_label": "participant in",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — participant in → {target}"
+  },
+  {
+    "source_qid": "Q140646287",
+    "target_qid": "Q96768289",
     "property_pid": "P710",
     "property_label": "participant",
     "relation_label": "participant in",
@@ -13844,6 +13112,858 @@
     "direction": "incoming",
     "hop": 1,
     "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140668597",
+    "target_qid": "Q136437758",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140668618",
+    "target_qid": "Q96768289",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140668641",
+    "target_qid": "Q136437796",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140668655",
+    "target_qid": "Q67470512",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140668672",
+    "target_qid": "Q136486110",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140668680",
+    "target_qid": "Q136443110",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140668702",
+    "target_qid": "Q136443056",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140668715",
+    "target_qid": "Q136437711",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140668858",
+    "target_qid": "Q131398793",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140668858",
+    "target_qid": "Q136443146",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140677771",
+    "target_qid": "Q136437417",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140677771",
+    "target_qid": "Q63930019",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140677870",
+    "target_qid": "Q136437417",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140678632",
+    "target_qid": "Q102173167",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140678632",
+    "target_qid": "Q126709793",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140678632",
+    "target_qid": "Q130068380",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140678632",
+    "target_qid": "Q131273499",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140678632",
+    "target_qid": "Q131288660",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140678632",
+    "target_qid": "Q63930019",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140679389",
+    "target_qid": "Q126709793",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140679389",
+    "target_qid": "Q63930019",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140679389",
+    "target_qid": "Q102173167",
+    "property_pid": "P767",
+    "property_label": "contributor to the creative work or subject",
+    "relation_label": "contributed to creative work",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — contributed to creative work → {target}"
+  },
+  {
+    "source_qid": "Q140679389",
+    "target_qid": "Q130068380",
+    "property_pid": "P767",
+    "property_label": "contributor to the creative work or subject",
+    "relation_label": "contributed to creative work",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — contributed to creative work → {target}"
+  },
+  {
+    "source_qid": "Q140679389",
+    "target_qid": "Q131273499",
+    "property_pid": "P767",
+    "property_label": "contributor to the creative work or subject",
+    "relation_label": "contributed to creative work",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — contributed to creative work → {target}"
+  },
+  {
+    "source_qid": "Q140679389",
+    "target_qid": "Q131288660",
+    "property_pid": "P767",
+    "property_label": "contributor to the creative work or subject",
+    "relation_label": "contributed to creative work",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — contributed to creative work → {target}"
+  },
+  {
+    "source_qid": "Q140679445",
+    "target_qid": "Q126709793",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140680019",
+    "target_qid": "Q136652663",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140685733",
+    "target_qid": "Q131398843",
+    "property_pid": "P710",
+    "property_label": "participant",
+    "relation_label": "participant in",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — participant in → {target}"
+  },
+  {
+    "source_qid": "Q140685733",
+    "target_qid": "Q136443110",
+    "property_pid": "P710",
+    "property_label": "participant",
+    "relation_label": "participant in",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — participant in → {target}"
+  },
+  {
+    "source_qid": "Q140685855",
+    "target_qid": "Q131398843",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140685862",
+    "target_qid": "Q136443110",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140685862",
+    "target_qid": "Q57539239",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140685862",
+    "target_qid": "Q136443110",
+    "property_pid": "P710",
+    "property_label": "participant",
+    "relation_label": "participant in",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — participant in → {target}"
+  },
+  {
+    "source_qid": "Q140686681",
+    "target_qid": "Q131273499",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140686681",
+    "target_qid": "Q131288660",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140688327",
+    "target_qid": "Q63930019",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140688756",
+    "target_qid": "Q63930019",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140688931",
+    "target_qid": "Q63930019",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140718759",
+    "target_qid": "Q84037826",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140725034",
+    "target_qid": "Q131279812",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140761661",
+    "target_qid": "Q131288446",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140761859",
+    "target_qid": "Q136443110",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140761922",
+    "target_qid": "Q136437796",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140764241",
+    "target_qid": "Q63930019",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140774738",
+    "target_qid": "Q131755406",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140780635",
+    "target_qid": "Q58153992",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140786929",
+    "target_qid": "Q136443056",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140787276",
+    "target_qid": "Q136486110",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140787446",
+    "target_qid": "Q131755406",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140787857",
+    "target_qid": "Q131755406",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140788306",
+    "target_qid": "Q131755406",
+    "property_pid": "P921",
+    "property_label": "main subject",
+    "relation_label": "main subject of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — main subject of → {target}"
+  },
+  {
+    "source_qid": "Q140790010",
+    "target_qid": "Q136652663",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140822104",
+    "target_qid": "Q27947704",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140841272",
+    "target_qid": "Q89704570",
+    "property_pid": "P710",
+    "property_label": "participant",
+    "relation_label": "participant in",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — participant in → {target}"
+  },
+  {
+    "source_qid": "Q140841455",
+    "target_qid": "Q89704570",
+    "property_pid": "P710",
+    "property_label": "participant",
+    "relation_label": "participant in",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — participant in → {target}"
+  },
+  {
+    "source_qid": "Q140841579",
+    "target_qid": "Q89704570",
+    "property_pid": "P527",
+    "property_label": "has part(s)",
+    "relation_label": "part of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — part of → {target}"
+  },
+  {
+    "source_qid": "Q140841791",
+    "target_qid": "Q89704570",
+    "property_pid": "P527",
+    "property_label": "has part(s)",
+    "relation_label": "part of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — part of → {target}"
+  },
+  {
+    "source_qid": "Q140869922",
+    "target_qid": "Q125581899",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140946091",
+    "target_qid": "Q131161926",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140973050",
+    "target_qid": "Q131273499",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q140979888",
+    "target_qid": "Q84037826",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q141009628",
+    "target_qid": "Q63930019",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q141009629",
+    "target_qid": "Q91290629",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q141013016",
+    "target_qid": "Q57539239",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q141390206",
+    "target_qid": "Q136443146",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q141395595",
+    "target_qid": "Q58165014",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q141395687",
+    "target_qid": "Q58165014",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q141408863",
+    "target_qid": "Q91595787",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q141499397",
+    "target_qid": "Q91595787",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q142139522",
+    "target_qid": "Q7183255",
+    "property_pid": "P921",
+    "property_label": "main subject",
+    "relation_label": "main subject of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — main subject of → {target}"
+  },
+  {
+    "source_qid": "Q142234062",
+    "target_qid": "Q60530788",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
     "relationship_type": "explicit",
     "explanation_template": "{source} — author of → {target}"
   },
@@ -14089,6 +14209,18 @@
   },
   {
     "source_qid": "Q20895785",
+    "target_qid": "Q20895800",
+    "property_pid": "P1416",
+    "property_label": "affiliation",
+    "relation_label": "affiliation",
+    "direction": "outgoing",
+    "hop": 1,
+    "evidence": "wikidata_entity_json",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — affiliation → {target}"
+  },
+  {
+    "source_qid": "Q20895785",
     "target_qid": "Q213439",
     "property_pid": "P1416",
     "property_label": "affiliation",
@@ -14246,6 +14378,18 @@
   {
     "source_qid": "Q20895785",
     "target_qid": "Q59140299",
+    "property_pid": "P463",
+    "property_label": "member of",
+    "relation_label": "member of",
+    "direction": "outgoing",
+    "hop": 1,
+    "evidence": "wikidata_entity_json",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — member of → {target}"
+  },
+  {
+    "source_qid": "Q20895785",
+    "target_qid": "Q81926811",
     "property_pid": "P463",
     "property_label": "member of",
     "relation_label": "member of",
@@ -14676,8 +14820,164 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
+    "source_qid": "Q22064518",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q22065138",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q22065244",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q22065294",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q22065299",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q22065658",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q22065675",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q22065680",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q22066093",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q22121983",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q22122036",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q22122322",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
     "source_qid": "Q22299336",
     "target_qid": "Q7183255",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q22676298",
+    "target_qid": "Q20895785",
     "property_pid": "P50",
     "property_label": "author",
     "relation_label": "author of",
@@ -14796,8 +15096,32 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
+    "source_qid": "Q24288781",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
     "source_qid": "Q24289022",
     "target_qid": "Q7183255",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q24489854",
+    "target_qid": "Q20895785",
     "property_pid": "P50",
     "property_label": "author",
     "relation_label": "author of",
@@ -15036,6 +15360,18 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
+    "source_qid": "Q25937026",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
     "source_qid": "Q26269944",
     "target_qid": "Q7183255",
     "property_pid": "P50",
@@ -15058,6 +15394,18 @@
     "evidence": "https://query-main.wikidata.org/sparql",
     "relationship_type": "explicit",
     "explanation_template": "{source} — editor of → {target}"
+  },
+  {
+    "source_qid": "Q26707522",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
   },
   {
     "source_qid": "Q26879255",
@@ -15168,6 +15516,18 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
+    "source_qid": "Q27171209",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
     "source_qid": "Q27204905",
     "target_qid": "Q7183255",
     "property_pid": "P50",
@@ -15182,6 +15542,18 @@
   {
     "source_qid": "Q27313486",
     "target_qid": "Q7183255",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q27313497",
+    "target_qid": "Q20895785",
     "property_pid": "P50",
     "property_label": "author",
     "relation_label": "author of",
@@ -15217,7 +15589,43 @@
   },
   {
     "source_qid": "Q27947704",
+    "target_qid": "Q11016",
+    "property_pid": "P101",
+    "property_label": "field of work",
+    "relation_label": "field of work",
+    "direction": "outgoing",
+    "hop": 1,
+    "evidence": "wikidata_entity_json",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — field of work → {target}"
+  },
+  {
+    "source_qid": "Q27947704",
+    "target_qid": "Q21201",
+    "property_pid": "P101",
+    "property_label": "field of work",
+    "relation_label": "field of work",
+    "direction": "outgoing",
+    "hop": 1,
+    "evidence": "wikidata_entity_json",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — field of work → {target}"
+  },
+  {
+    "source_qid": "Q27947704",
     "target_qid": "Q2445082",
+    "property_pid": "P101",
+    "property_label": "field of work",
+    "relation_label": "field of work",
+    "direction": "outgoing",
+    "hop": 1,
+    "evidence": "wikidata_entity_json",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — field of work → {target}"
+  },
+  {
+    "source_qid": "Q27947704",
+    "target_qid": "Q336",
     "property_pid": "P101",
     "property_label": "field of work",
     "relation_label": "field of work",
@@ -15326,6 +15734,18 @@
   {
     "source_qid": "Q28304560",
     "target_qid": "Q7183255",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q28368073",
+    "target_qid": "Q20895785",
     "property_pid": "P50",
     "property_label": "author",
     "relation_label": "author of",
@@ -15480,6 +15900,18 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
+    "source_qid": "Q28650443",
+    "target_qid": "Q7183255",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
     "source_qid": "Q28658201",
     "target_qid": "Q58165014",
     "property_pid": "P50",
@@ -15516,8 +15948,116 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
+    "source_qid": "Q28678693",
+    "target_qid": "Q7183255",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q28710196",
+    "target_qid": "Q7183255",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
     "source_qid": "Q28710240",
     "target_qid": "Q57231962",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q28727328",
+    "target_qid": "Q7183255",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q28732419",
+    "target_qid": "Q7183255",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q28750206",
+    "target_qid": "Q7183255",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q28751201",
+    "target_qid": "Q7183255",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q28751894",
+    "target_qid": "Q7183255",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q28754957",
+    "target_qid": "Q7183255",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q28766803",
+    "target_qid": "Q7183255",
     "property_pid": "P50",
     "property_label": "author",
     "relation_label": "author of",
@@ -15536,6 +16076,18 @@
     "direction": "incoming",
     "hop": 1,
     "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q28913566",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
     "relationship_type": "explicit",
     "explanation_template": "{source} — author of → {target}"
   },
@@ -15564,6 +16116,174 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
+    "source_qid": "Q28942417",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q28969528",
+    "target_qid": "Q7183255",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q28969532",
+    "target_qid": "Q7183255",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q28974690",
+    "target_qid": "Q7183255",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q28974693",
+    "target_qid": "Q7183255",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q28974694",
+    "target_qid": "Q7183255",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q28974701",
+    "target_qid": "Q7183255",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q28974702",
+    "target_qid": "Q7183255",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q28974704",
+    "target_qid": "Q7183255",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q28974708",
+    "target_qid": "Q7183255",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q28974710",
+    "target_qid": "Q7183255",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q28974712",
+    "target_qid": "Q7183255",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q29051423",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q29056926",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
     "source_qid": "Q29109170",
     "target_qid": "Q60530788",
     "property_pid": "P50",
@@ -15578,6 +16298,18 @@
   {
     "source_qid": "Q29109184",
     "target_qid": "Q60530788",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q29168530",
+    "target_qid": "Q20895785",
     "property_pid": "P50",
     "property_label": "author",
     "relation_label": "author of",
@@ -15648,6 +16380,18 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
+    "source_qid": "Q31026957",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
     "source_qid": "Q31110555",
     "target_qid": "Q61041982",
     "property_pid": "P767",
@@ -15662,6 +16406,18 @@
   {
     "source_qid": "Q31159302",
     "target_qid": "Q131273499",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q33269085",
+    "target_qid": "Q20895785",
     "property_pid": "P50",
     "property_label": "author",
     "relation_label": "author of",
@@ -15744,6 +16500,18 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
+    "source_qid": "Q34381225",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
     "source_qid": "Q34572872",
     "target_qid": "Q57987694",
     "property_pid": "P50",
@@ -15806,6 +16574,18 @@
   {
     "source_qid": "Q35668793",
     "target_qid": "Q125581899",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q35984678",
+    "target_qid": "Q20895785",
     "property_pid": "P50",
     "property_label": "author",
     "relation_label": "author of",
@@ -16092,6 +16872,18 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
+    "source_qid": "Q41799194",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
     "source_qid": "Q42617812",
     "target_qid": "Q56999444",
     "property_pid": "P50",
@@ -16142,6 +16934,18 @@
   {
     "source_qid": "Q43281567",
     "target_qid": "Q2445082",
+    "property_pid": "P101",
+    "property_label": "field of work",
+    "relation_label": "field of work",
+    "direction": "outgoing",
+    "hop": 1,
+    "evidence": "wikidata_entity_json",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — field of work → {target}"
+  },
+  {
+    "source_qid": "Q43281567",
+    "target_qid": "Q28455673",
     "property_pid": "P101",
     "property_label": "field of work",
     "relation_label": "field of work",
@@ -16392,6 +17196,18 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
+    "source_qid": "Q46628904",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
     "source_qid": "Q46791987",
     "target_qid": "Q57987694",
     "property_pid": "P50",
@@ -16560,6 +17376,18 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
+    "source_qid": "Q50333744",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
     "source_qid": "Q50529239",
     "target_qid": "Q67470512",
     "property_pid": "P50",
@@ -16582,6 +17410,18 @@
     "evidence": "https://query-main.wikidata.org/sparql",
     "relationship_type": "explicit",
     "explanation_template": "{source} — participant in → {target}"
+  },
+  {
+    "source_qid": "Q50813856",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
   },
   {
     "source_qid": "Q50850854",
@@ -16824,8 +17664,68 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
+    "source_qid": "Q51557133",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
     "source_qid": "Q51591479",
     "target_qid": "Q67470512",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q51609411",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q51609709",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q51612911",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q51613194",
+    "target_qid": "Q20895785",
     "property_pid": "P50",
     "property_label": "author",
     "relation_label": "author of",
@@ -16920,6 +17820,162 @@
     "explanation_template": "{source} — participant in → {target}"
   },
   {
+    "source_qid": "Q53170418",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q53170424",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q53170545",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q53170561",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q53170653",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q53170656",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q53170662",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q53170672",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q53170691",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q53844513",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q54655231",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q54655452",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q54655454",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
     "source_qid": "Q54856362",
     "target_qid": "Q20895785",
     "property_pid": "P710",
@@ -16930,6 +17986,42 @@
     "evidence": "https://query-main.wikidata.org/sparql",
     "relationship_type": "explicit",
     "explanation_template": "{source} — participant in → {target}"
+  },
+  {
+    "source_qid": "Q54884579",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q54988357",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q55118620",
+    "target_qid": "Q20895785",
+    "property_pid": "P767",
+    "property_label": "contributor to the creative work or subject",
+    "relation_label": "contributed to creative work",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-main.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — contributed to creative work → {target}"
   },
   {
     "source_qid": "Q55387287",
@@ -16958,6 +18050,18 @@
   {
     "source_qid": "Q56049784",
     "target_qid": "Q27947704",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q56235886",
+    "target_qid": "Q20895785",
     "property_pid": "P50",
     "property_label": "author",
     "relation_label": "author of",
@@ -17030,6 +18134,18 @@
   {
     "source_qid": "Q56505468",
     "target_qid": "Q1190812",
+    "property_pid": "P1416",
+    "property_label": "affiliation",
+    "relation_label": "affiliation",
+    "direction": "outgoing",
+    "hop": 1,
+    "evidence": "wikidata_entity_json",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — affiliation → {target}"
+  },
+  {
+    "source_qid": "Q56505468",
+    "target_qid": "Q5440783",
     "property_pid": "P1416",
     "property_label": "affiliation",
     "relation_label": "affiliation",
@@ -17198,6 +18314,18 @@
   {
     "source_qid": "Q56999444",
     "target_qid": "Q1216646",
+    "property_pid": "P1416",
+    "property_label": "affiliation",
+    "relation_label": "affiliation",
+    "direction": "outgoing",
+    "hop": 1,
+    "evidence": "wikidata_entity_json",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — affiliation → {target}"
+  },
+  {
+    "source_qid": "Q56999444",
+    "target_qid": "Q25338539",
     "property_pid": "P1416",
     "property_label": "affiliation",
     "relation_label": "affiliation",
@@ -17617,7 +18745,31 @@
   },
   {
     "source_qid": "Q57414973",
+    "target_qid": "Q104761624",
+    "property_pid": "P1416",
+    "property_label": "affiliation",
+    "relation_label": "affiliation",
+    "direction": "outgoing",
+    "hop": 1,
+    "evidence": "wikidata_entity_json",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — affiliation → {target}"
+  },
+  {
+    "source_qid": "Q57414973",
     "target_qid": "Q112082060",
+    "property_pid": "P1416",
+    "property_label": "affiliation",
+    "relation_label": "affiliation",
+    "direction": "outgoing",
+    "hop": 1,
+    "evidence": "wikidata_entity_json",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — affiliation → {target}"
+  },
+  {
+    "source_qid": "Q57414973",
+    "target_qid": "Q5440783",
     "property_pid": "P1416",
     "property_label": "affiliation",
     "relation_label": "affiliation",
@@ -17784,6 +18936,18 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
+    "source_qid": "Q57832802",
+    "target_qid": "Q43281567",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
     "source_qid": "Q57889254",
     "target_qid": "Q58098557",
     "property_pid": "P50",
@@ -17833,6 +18997,18 @@
   },
   {
     "source_qid": "Q57987694",
+    "target_qid": "Q140704938",
+    "property_pid": "P108",
+    "property_label": "employer",
+    "relation_label": "employer",
+    "direction": "outgoing",
+    "hop": 1,
+    "evidence": "wikidata_entity_json",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — employer → {target}"
+  },
+  {
+    "source_qid": "Q57987694",
     "target_qid": "Q168756",
     "property_pid": "P108",
     "property_label": "employer",
@@ -17842,6 +19018,18 @@
     "evidence": "wikidata_entity_json",
     "relationship_type": "explicit",
     "explanation_template": "{source} — employer → {target}"
+  },
+  {
+    "source_qid": "Q57987694",
+    "target_qid": "Q140704938",
+    "property_pid": "P1416",
+    "property_label": "affiliation",
+    "relation_label": "affiliation",
+    "direction": "outgoing",
+    "hop": 1,
+    "evidence": "wikidata_entity_json",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — affiliation → {target}"
   },
   {
     "source_qid": "Q57987694",
@@ -17904,6 +19092,18 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
+    "source_qid": "Q58068883",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
     "source_qid": "Q58073522",
     "target_qid": "Q58098557",
     "property_pid": "P50",
@@ -17942,18 +19142,6 @@
   {
     "source_qid": "Q58098557",
     "target_qid": "Q3738960",
-    "property_pid": "P101",
-    "property_label": "field of work",
-    "relation_label": "field of work",
-    "direction": "outgoing",
-    "hop": 1,
-    "evidence": "wikidata_entity_json",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — field of work → {target}"
-  },
-  {
-    "source_qid": "Q58098557",
-    "target_qid": "Q5381367",
     "property_pid": "P101",
     "property_label": "field of work",
     "relation_label": "field of work",
@@ -18121,18 +19309,6 @@
   },
   {
     "source_qid": "Q58153992",
-    "target_qid": "Q5381367",
-    "property_pid": "P101",
-    "property_label": "field of work",
-    "relation_label": "field of work",
-    "direction": "outgoing",
-    "hop": 1,
-    "evidence": "wikidata_entity_json",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — field of work → {target}"
-  },
-  {
-    "source_qid": "Q58153992",
     "target_qid": "Q1129925",
     "property_pid": "P108",
     "property_label": "employer",
@@ -18158,6 +19334,18 @@
   {
     "source_qid": "Q58153992",
     "target_qid": "Q120752086",
+    "property_pid": "P1416",
+    "property_label": "affiliation",
+    "relation_label": "affiliation",
+    "direction": "outgoing",
+    "hop": 1,
+    "evidence": "wikidata_entity_json",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — affiliation → {target}"
+  },
+  {
+    "source_qid": "Q58153992",
+    "target_qid": "Q140725999",
     "property_pid": "P1416",
     "property_label": "affiliation",
     "relation_label": "affiliation",
@@ -18540,6 +19728,18 @@
     "explanation_template": "{source} — member of → {target}"
   },
   {
+    "source_qid": "Q58484849",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
     "source_qid": "Q58528696",
     "target_qid": "Q131364647",
     "property_pid": "P50",
@@ -18912,6 +20112,18 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
+    "source_qid": "Q59654195",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
     "source_qid": "Q60114004",
     "target_qid": "Q56505468",
     "property_pid": "P50",
@@ -19081,6 +20293,30 @@
   },
   {
     "source_qid": "Q60530788",
+    "target_qid": "Q140705172",
+    "property_pid": "P1416",
+    "property_label": "affiliation",
+    "relation_label": "affiliation",
+    "direction": "outgoing",
+    "hop": 1,
+    "evidence": "wikidata_entity_json",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — affiliation → {target}"
+  },
+  {
+    "source_qid": "Q60530788",
+    "target_qid": "Q140705306",
+    "property_pid": "P1416",
+    "property_label": "affiliation",
+    "relation_label": "affiliation",
+    "direction": "outgoing",
+    "hop": 1,
+    "evidence": "wikidata_entity_json",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — affiliation → {target}"
+  },
+  {
+    "source_qid": "Q60530788",
     "target_qid": "Q3947008",
     "property_pid": "P1416",
     "property_label": "affiliation",
@@ -19201,6 +20437,30 @@
   },
   {
     "source_qid": "Q61041982",
+    "target_qid": "Q918779",
+    "property_pid": "P101",
+    "property_label": "field of work",
+    "relation_label": "field of work",
+    "direction": "outgoing",
+    "hop": 1,
+    "evidence": "wikidata_entity_json",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — field of work → {target}"
+  },
+  {
+    "source_qid": "Q61041982",
+    "target_qid": "Q134467046",
+    "property_pid": "P108",
+    "property_label": "employer",
+    "relation_label": "employer",
+    "direction": "outgoing",
+    "hop": 1,
+    "evidence": "wikidata_entity_json",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — employer → {target}"
+  },
+  {
+    "source_qid": "Q61041982",
     "target_qid": "Q1801980",
     "property_pid": "P108",
     "property_label": "employer",
@@ -19225,7 +20485,7 @@
   },
   {
     "source_qid": "Q61041982",
-    "target_qid": "Q137263742",
+    "target_qid": "Q134467046",
     "property_pid": "P1416",
     "property_label": "affiliation",
     "relation_label": "affiliation",
@@ -19237,7 +20497,7 @@
   },
   {
     "source_qid": "Q61041982",
-    "target_qid": "Q1801980",
+    "target_qid": "Q137263742",
     "property_pid": "P1416",
     "property_label": "affiliation",
     "relation_label": "affiliation",
@@ -19274,6 +20534,18 @@
   {
     "source_qid": "Q61041982",
     "target_qid": "Q118147033",
+    "property_pid": "P463",
+    "property_label": "member of",
+    "relation_label": "member of",
+    "direction": "outgoing",
+    "hop": 1,
+    "evidence": "wikidata_entity_json",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — member of → {target}"
+  },
+  {
+    "source_qid": "Q61041982",
+    "target_qid": "Q5440783",
     "property_pid": "P463",
     "property_label": "member of",
     "relation_label": "member of",
@@ -19416,6 +20688,18 @@
     "explanation_template": "{source} — author of → {target}"
   },
   {
+    "source_qid": "Q62565206",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
     "source_qid": "Q62574007",
     "target_qid": "Q84037826",
     "property_pid": "P50",
@@ -19514,6 +20798,30 @@
   {
     "source_qid": "Q63387413",
     "target_qid": "Q61041982",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q63392519",
+    "target_qid": "Q20895785",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q63433973",
+    "target_qid": "Q20895785",
     "property_pid": "P50",
     "property_label": "author",
     "relation_label": "author of",
@@ -19753,7 +21061,31 @@
   },
   {
     "source_qid": "Q63930019",
+    "target_qid": "Q23647168",
+    "property_pid": "P101",
+    "property_label": "field of work",
+    "relation_label": "field of work",
+    "direction": "outgoing",
+    "hop": 1,
+    "evidence": "wikidata_entity_json",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — field of work → {target}"
+  },
+  {
+    "source_qid": "Q63930019",
     "target_qid": "Q2445082",
+    "property_pid": "P101",
+    "property_label": "field of work",
+    "relation_label": "field of work",
+    "direction": "outgoing",
+    "hop": 1,
+    "evidence": "wikidata_entity_json",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — field of work → {target}"
+  },
+  {
+    "source_qid": "Q63930019",
+    "target_qid": "Q29051",
     "property_pid": "P101",
     "property_label": "field of work",
     "relation_label": "field of work",
@@ -19778,6 +21110,18 @@
   {
     "source_qid": "Q63930019",
     "target_qid": "Q178848",
+    "property_pid": "P1416",
+    "property_label": "affiliation",
+    "relation_label": "affiliation",
+    "direction": "outgoing",
+    "hop": 1,
+    "evidence": "wikidata_entity_json",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — affiliation → {target}"
+  },
+  {
+    "source_qid": "Q63930019",
+    "target_qid": "Q25338539",
     "property_pid": "P1416",
     "property_label": "affiliation",
     "relation_label": "affiliation",
@@ -19838,6 +21182,18 @@
   {
     "source_qid": "Q64114727",
     "target_qid": "Q91290629",
+    "property_pid": "P50",
+    "property_label": "author",
+    "relation_label": "author of",
+    "direction": "incoming",
+    "hop": 1,
+    "evidence": "https://query-scholarly.wikidata.org/sparql",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — author of → {target}"
+  },
+  {
+    "source_qid": "Q64225211",
+    "target_qid": "Q20895785",
     "property_pid": "P50",
     "property_label": "author",
     "relation_label": "author of",
@@ -20317,6 +21673,18 @@
   },
   {
     "source_qid": "Q7183255",
+    "target_qid": "Q142139522",
+    "property_pid": "P1343",
+    "property_label": "described by source",
+    "relation_label": "described by source",
+    "direction": "outgoing",
+    "hop": 1,
+    "evidence": "wikidata_entity_json",
+    "relationship_type": "explicit",
+    "explanation_template": "{source} — described by source → {target}"
+  },
+  {
+    "source_qid": "Q7183255",
     "target_qid": "Q50386370",
     "property_pid": "P1416",
     "property_label": "affiliation",
@@ -20725,18 +22093,6 @@
   },
   {
     "source_qid": "Q84037826",
-    "target_qid": "Q5381367",
-    "property_pid": "P101",
-    "property_label": "field of work",
-    "relation_label": "field of work",
-    "direction": "outgoing",
-    "hop": 1,
-    "evidence": "wikidata_entity_json",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — field of work → {target}"
-  },
-  {
-    "source_qid": "Q84037826",
     "target_qid": "Q263064",
     "property_pid": "P108",
     "property_label": "employer",
@@ -20821,18 +22177,6 @@
   },
   {
     "source_qid": "Q88564972",
-    "target_qid": "Q5381367",
-    "property_pid": "P101",
-    "property_label": "field of work",
-    "relation_label": "field of work",
-    "direction": "outgoing",
-    "hop": 1,
-    "evidence": "wikidata_entity_json",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — field of work → {target}"
-  },
-  {
-    "source_qid": "Q88564972",
     "target_qid": "Q168756",
     "property_pid": "P108",
     "property_label": "employer",
@@ -20894,18 +22238,6 @@
   {
     "source_qid": "Q89704570",
     "target_qid": "Q139582272",
-    "property_pid": "P101",
-    "property_label": "field of work",
-    "relation_label": "field of work",
-    "direction": "outgoing",
-    "hop": 1,
-    "evidence": "wikidata_entity_json",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — field of work → {target}"
-  },
-  {
-    "source_qid": "Q89704570",
-    "target_qid": "Q5381367",
     "property_pid": "P101",
     "property_label": "field of work",
     "relation_label": "field of work",
@@ -21062,18 +22394,6 @@
   {
     "source_qid": "Q90579127",
     "target_qid": "Q139582272",
-    "property_pid": "P101",
-    "property_label": "field of work",
-    "relation_label": "field of work",
-    "direction": "outgoing",
-    "hop": 1,
-    "evidence": "wikidata_entity_json",
-    "relationship_type": "explicit",
-    "explanation_template": "{source} — field of work → {target}"
-  },
-  {
-    "source_qid": "Q90579127",
-    "target_qid": "Q5381367",
     "property_pid": "P101",
     "property_label": "field of work",
     "relation_label": "field of work",

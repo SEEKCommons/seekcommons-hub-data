@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-07-22T18:55:19Z",
+  "generated_at": "2026-12-16T22:08:27Z",
   "seed_qids": [
     "Q63930019",
     "Q102173167",
@@ -77,9 +77,9 @@
   "max_hops": 1,
   "max_nodes": 1500,
   "include_incoming": true,
-  "entity_count": 1424,
-  "explicit_relationship_count": 1842,
-  "derived_relationship_count": 8033,
+  "entity_count": 1500,
+  "explicit_relationship_count": 1952,
+  "derived_relationship_count": 8197,
   "source": "Wikidata via wbgetentities + WDQS main/scholarly endpoints",
   "property_allowlist": {
     "path": "/home/fido/code/bookish-funicular/property_allowlist.json",
@@ -127,8 +127,8 @@
     "provider": "tinfoil",
     "model": "nomic-embed-text",
     "taxonomy_path": "/home/fido/code/bookish-funicular/semantic_categories.json",
-    "category_count": 7,
-    "threshold": 0.2,
+    "category_count": 5,
+    "threshold": 0.34,
     "max_categories": 3,
     "profile_facets": [
       "topics"
@@ -136,7 +136,7 @@
     "cache_path": "/home/fido/code/bookish-funicular/.cache/semantic_embeddings.json",
     "api_key_env": "TINFOIL_API_KEY",
     "api_key_env_present": true,
-    "assigned_entity_count": 1424
+    "assigned_entity_count": 1500
   },
   "unresolved_facet_label_count": 0,
   "unresolved_facet_label_sample": [],
